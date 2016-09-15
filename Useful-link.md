@@ -20,5 +20,6 @@ The OpenSoC Fabric is an ongoing project to create a open source network-on-chip
 Open source low latency network-on-chip (NoC) router RTL in Verilog for FPGA. The code is optimized for low hardware cost and high operating speed.
 
 [http://nocs.stanford.edu/cgi-bin/trac.cgi/wiki](http://nocs.stanford.edu/cgi-bin/trac.cgi/wiki)
-Tthe website of the Network-on-Chip project of the ​Concurrent VLSI Architecture group at ​Stanford University.
+
+The website of the Network-on-Chip project of the ​Concurrent VLSI Architecture group at ​Stanford University.
 
