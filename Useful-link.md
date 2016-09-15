@@ -11,3 +11,7 @@ Main features:
 * Wormhole routing, strict ordering
 * Round-robin arbitration for link multiplexing
 
+[http://www.opensocfabric.org](http://www.opensocfabric.org)
+
+The OpenSoC Fabric is an ongoing project to create a open source network-on-chip generator capable of creating a synthesizeable network for connecting processors, memory and I/O devices.
+
