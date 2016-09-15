@@ -5,8 +5,8 @@ It is a straight forward implementation with a strong focus on easiness to under
 
 Main features:
 
-Virtual channel support
-Flexible router configuration (number of input ports, number of output ports,..)
-Wormhole routing, strict ordering
-Round-robin arbitration for link multiplexing
+* * Virtual channel support
+* * Flexible router configuration (number of input ports, number of output ports,..)
+* * Wormhole routing, strict ordering
+* * Round-robin arbitration for link multiplexing
 
