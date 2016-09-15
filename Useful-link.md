@@ -18,8 +18,12 @@ The OpenSoC Fabric is an ongoing project to create a open source network-on-chip
 [https://nocrouter.codeplex.com/](https://nocrouter.codeplex.com/)
 
 Open source low latency network-on-chip (NoC) router RTL in Verilog for FPGA. The code is optimized for low hardware cost and high operating speed.
+We benchmark our work against two other high performance opensource NoC router architecture: 
+- CONNECT: http://users.ece.cmu.edu/~mpapamic/connect/
+- Stanford NoC: https://nocs.stanford.edu/cgi-bin/trac.cgi/wiki/Resources/Router
+
+Our proposed router outperform CONNECT with 50 % lesser hardware resources usage and works with twice operating frequency when CONNECT is configured as one-clock cycle latency router and compared to two-clock cycle latency works with 35~20 % higher operating frequency. 
 
 [http://nocs.stanford.edu/cgi-bin/trac.cgi/wiki](http://nocs.stanford.edu/cgi-bin/trac.cgi/wiki)
 
 The website of the Network-on-Chip project of the ​Concurrent VLSI Architecture group at ​Stanford University.
-
