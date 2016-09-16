@@ -27,3 +27,7 @@ Our proposed router outperform CONNECT with 50 % lesser hardware resources usage
 [http://nocs.stanford.edu/cgi-bin/trac.cgi/wiki](http://nocs.stanford.edu/cgi-bin/trac.cgi/wiki)
 
 The website of the Network-on-Chip project of the ​Concurrent VLSI Architecture group at ​Stanford University.
+
+http://projects.csail.mit.edu/heracles/index.html
+
+Heracles is a complete multicore system written in Verilog. It is fully parameterized and can be reconfigured and synthesized into different topologies, sizes, and memory configurations.
