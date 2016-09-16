@@ -1,4 +1,5 @@
 http://www.eecg.toronto.edu/~enright/ece1749h11/outline.html
+
 Interconnection Networks for Parallel Computer Architectures Spring 2011
 
 
