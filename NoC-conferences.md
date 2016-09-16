@@ -10,3 +10,4 @@ NOC 2016: http://noc2016.iscte-iul.pt/
 
 MCSoC 2016: http://mcsoc-forum.org
 
+RecoSoC 2016: http://www.recosoc.org/
