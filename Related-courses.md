@@ -1,3 +1,7 @@
+http://www.eecg.toronto.edu/~enright/ece1749h11/outline.html
+Interconnection Networks for Parallel Computer Architectures Spring 2011
+
+
 http://people.ece.cornell.edu/land/courses/ece5760/
 
 Advanced Microcontroller Design and system-on-chip Spring 2016.
