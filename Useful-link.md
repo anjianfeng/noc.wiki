@@ -6,6 +6,10 @@ http://www.princeton.edu/~carch/kaisopos/FaultModel/
 
 A Fault Modeling Tool for NoCs 
 
+http://www.eecg.utoronto.ca/~jayar/software/software.html
+
+FPGA CAD Software From the Toronto FPGA Research Group
+
 [http://www.lisnoc.org/](http://www.lisnoc.org/)
 
 LISNoC is a free Network-on-Chip implementation, mainly for academic or teaching purposes, but freely available for any use under the MIT license. It is implemented in Verilog.
