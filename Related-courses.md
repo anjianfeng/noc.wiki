@@ -2,6 +2,9 @@ http://www.eecg.toronto.edu/~enright/ece1749h11/outline.html
 
 Interconnection Networks for Parallel Computer Architectures Spring 2011
 
+http://www.cs.utah.edu/~rajeev/cs7820/
+
+Spring 2008: CS 7820 Parallel Computer Architecture
 
 http://people.ece.cornell.edu/land/courses/ece5760/
 
