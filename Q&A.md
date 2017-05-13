@@ -18,4 +18,12 @@ mkswap swap.img
 exit
 ```
 
-# 2.
+# 2. 缺少numpy怎么安装？
+运行python绘制延迟、吞吐率统计图时可能会报缺少numpy模块：
+```
+python statPlot.py −c channelUtilOut.csv −l latency.csv −r routerUtilOut.csv
+```
+请使用如下命令安装缺少的模块：
+```
+sudo apt-get install python-numpy python-scipy python-matplotlib ipython ipython-notebook python-pandas python-sympy python-nose
+```
