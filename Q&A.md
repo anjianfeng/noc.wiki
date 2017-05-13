@@ -15,6 +15,7 @@ mkdir /swap
 cd /swap
 dd if=/dev/zero of=swap.img bs=1M count=10240
 mkswap swap.img
+exit
 ```
 
 # 2.
