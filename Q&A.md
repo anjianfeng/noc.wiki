@@ -25,5 +25,5 @@ python statPlot.py −c channelUtilOut.csv −l latency.csv −r routerUtilOut.c
 ```
 请使用如下命令安装缺少的模块：
 ```
-sudo apt-get install python-numpy python-scipy python-matplotlib ipython ipython-notebook python-pandas python-sympy python-nose
+sudo apt-get install python-numpy python-matplotlib
 ```
