@@ -7,5 +7,14 @@ sudo swapon /swap/swap.img
 ```
 free -m
 ```
+如果你上节课没有创建好虚拟内存文件，请参考以下步骤创建:
+
+```
+sudo   su
+mkdir /swap
+cd /swap
+dd if=/dev/zero of=swap.img bs=1M count=10240
+mkswap swap.img
+```
 
 # 2.
